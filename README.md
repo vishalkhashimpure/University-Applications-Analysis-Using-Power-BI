@@ -442,13 +442,6 @@ Based on the dashboard analysis, the following recommendations can be considered
 
 ---
 
-## 📊 Dashboard Preview
-
-![Uploading 5. university Dashboard.png…]()
-
-
----
-
 ## 👨‍💻 Project Type
 
 Data Analytics | Business Analytics | Power BI Dashboard
