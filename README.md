@@ -444,7 +444,8 @@ Based on the dashboard analysis, the following recommendations can be considered
 
 ## 📊 Dashboard Preview
 
-![University Applications Dashboard](dashboard.png)
+![Uploading 5. university Dashboard.png…]()
+
 
 ---
 
